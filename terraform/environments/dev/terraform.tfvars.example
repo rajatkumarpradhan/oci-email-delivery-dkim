@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill in. Never commit terraform.tfvars.
+region           = "ap-mumbai-1"
+tenancy_ocid     = "ocid1.tenancy.oc1..example"
+compartment_ocid = "ocid1.compartment.oc1..example"
+email_domain     = "mail.example.com"
+sender_address   = "noreply@mail.example.com"
+dkim_selector    = "bombay-202612-1"
